@@ -48,6 +48,8 @@ flutter:
     - .env
     - assets/
     - assets/backgrounds/
+    - assets/icons/
+    - assets/lottie/
 
 
 

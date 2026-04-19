@@ -1,7 +1,7 @@
 // data/remote/constaltions_model.dart
 import 'package:nebula/data/remote/image_model.dart';
 
-class Constellation {
+class ConstellationModel {
   final String season;
   final String iauCode;
   final String latinName;
@@ -19,7 +19,7 @@ class Constellation {
   final String nameOrigin;
   final ImageModel image;
 
-  Constellation({
+  ConstellationModel({
     required this.season,
     required this.iauCode,
     required this.latinName,
@@ -38,8 +38,8 @@ class Constellation {
     required this.image,
   });
 
-  factory Constellation.fromJson(Map<String, dynamic> json) {
-    return Constellation(
+  factory ConstellationModel.fromJson(Map<String, dynamic> json) {
+    return ConstellationModel(
       season: json['season_saison'],
       iauCode: json['iau_code'],
       latinName: json['latin_name_nom_latin'],
