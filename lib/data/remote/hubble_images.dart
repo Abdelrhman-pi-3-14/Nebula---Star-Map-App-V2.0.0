@@ -1,7 +1,7 @@
 // data/remote/hubble_images.dart
 import 'package:nebula/data/remote/image_model.dart';
 
-class HubblePhoto {
+class HubblePhotoModel {
   final int photoId;
   final String title;
   final String description;
@@ -15,7 +15,7 @@ class HubblePhoto {
   final String pageUrl;
   final String tags;
 
-  const HubblePhoto({
+  const HubblePhotoModel({
     required this.photoId,
     required this.title,
     required this.description,
@@ -30,20 +30,20 @@ class HubblePhoto {
     required this.tags,
   });
 
-  factory HubblePhoto.fromJson(Map<String, dynamic> json) {
-    return HubblePhoto(
-      photoId: json['photo_id'] ?? 0,
-      title: json['photo_title'] ?? '',
-      description: json['photo_description'] ?? '',
+  factory HubblePhotoModel.fromJson(Map<String, dynamic> json) {
+    return HubblePhotoModel(
+      photoId: (json['photo_id'] as num?)?.toInt() ?? 0,
+      title: (json['photo_title'] as String?) ?? '',
+      description: (json['photo_description'] as String?) ?? '',
       image: ImageModel.fromJson(json['photo_url_m'] ?? {}),
-      dateTaken: json['photo_date_taken'] ?? '',
+      dateTaken: (json['photo_date_taken'] as String?) ?? '',
       height: (json['photo_height'] as num?)?.toInt() ?? 0,
       width: (json['photo_width'] as num?)?.toInt() ?? 0,
-      license: json['photo_license'] ?? '',
-      albumId: json['album_id'] ?? 0,
-      albumName: json['album_name_tags'] ?? '',
-      pageUrl: json['url'] ?? '',
-      tags: json['tags'] ?? '',
+      license: (json['photo_license'] as String?) ?? '',
+      albumId: (json['album_id'] as num?)?.toInt() ?? 0,
+      albumName: (json['album_name_tags'] as String?) ?? '',
+      pageUrl: (json['url'] as String?) ?? '',
+      tags: (json['tags'] as String?) ?? '',
     );
   }
 
@@ -64,5 +64,3 @@ class HubblePhoto {
     };
   }
 }
-
-

@@ -28,17 +28,20 @@ class ImageModel {
 
   factory ImageModel.fromJson(Map<String, dynamic> json) {
     return ImageModel(
-      thumbnail: json['thumbnail'],
-      filename: json['filename'],
-      format: json['format'],
-      width: json['width'],
-      mimetype: json['mimetype'],
-      etag: json['etag'],
-      id: json['id'],
-      lastSynchronized: json['last_synchronized'],
-      colorSummary: List<String>.from(json['color_summary']),
-      height: json['height'],
-      url: json['url'],
+      thumbnail: json['thumbnail'] as bool? ?? false,
+      filename: json['filename'] as String? ?? '',
+      format: json['format'] as String? ?? '',
+      width: (json['width'] as num?)?.toInt() ?? 0,
+      mimetype: json['mimetype'] as String? ?? '',
+      etag: json['etag'] as String? ?? '',
+      id: json['id'] as String? ?? '',
+      lastSynchronized: json['last_synchronized'] as String? ?? '',
+      colorSummary: (json['color_summary'] as List?)
+              ?.map((e) => e.toString())
+              .toList() ??
+          [],
+      height: (json['height'] as num?)?.toInt() ?? 0,
+      url: json['url'] as String? ?? '',
     );
   }
 

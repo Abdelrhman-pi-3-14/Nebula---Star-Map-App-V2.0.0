@@ -1,30 +1,51 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hive/hive.dart';
+import 'package:nebula/data/local/cache/constellation_cache.dart';
+import 'package:nebula/data/local/cache/hubble_cache.dart';
+import 'package:nebula/data/local/cache/nasa_api_cache.dart';
+import 'package:nebula/data/repositories/hubble_repo.dart';
+import 'package:nebula/data/repositories/nasa_api_repo.dart';
+import 'package:nebula/data/repositories/star_constellations.dart';
+import 'package:nebula/data/services/local/caching/constlation_caching.dart';
+import 'package:nebula/data/services/local/caching/hubble_caching.dart';
+import 'package:nebula/data/services/local/caching/nasa_caching.dart';
+import 'package:nebula/data/services/remote/constilation_service.dart';
+import 'package:nebula/data/services/remote/hubble_service.dart';
+import 'package:nebula/data/services/remote/nasa_pic_of_day.dart';
 
 import 'package:nebula/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  testWidgets('App builds without crashing', (WidgetTester tester) async {
+    final apodCacheBox = await Hive.openBox<ApodModelCaching>('apodCache');
+    final metaBox = await Hive.openBox('meta');
+    final hubbleImagesBox =
+    await Hive.openBox<List<HubblePhotoCacheModel>>('hubbleImagesCache');
+    final constellationBox =
+    await Hive.openBox<List<ConstellationModelCache>>('constellationCache');
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    final nasaCaching = NasaApiCaching(apodCacheBox, metaBox);
+    final nasaService = NasaPicOfDay();
+    final nasaRepo = NasaApiRepo(nasaCaching, nasaService);
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
+    final hubbleCaching = HubbleCaching(hubbleImagesBox);
+    final hubbleService = HubbleService();
+    final hubbleRepo = HubbleRepo(hubbleService, hubbleCaching);
+
+    final constellationCaching = ConstellationCaching(constellationBox);
+    final constellationService = ConstellationsService();
+    final constellationRepo =
+    ConstellationsRepo(constellationService, constellationCaching);
+
+    await tester.pumpWidget(MyApp(
+      nasaRepo: nasaRepo,
+      hubbleRepo: hubbleRepo,
+      constellationRepo: constellationRepo,
+    ));
+
     await tester.pump();
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    expect(find.byType(MaterialApp), findsOneWidget);
   });
 }

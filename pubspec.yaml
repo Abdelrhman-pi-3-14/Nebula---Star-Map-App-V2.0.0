@@ -5,12 +5,12 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.9.2
+  sdk: '>=3.5.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
+  cupertino_icons: ^1.0.8  
   lottie: ^3.3.2
   smooth_page_indicator: ^1.1.0
   dio: ^5.9.0
@@ -31,6 +31,8 @@ dependencies:
   vector_graphics_compiler: ^1.1.9
   curved_navigation_bar: ^1.0.6
   flutter_launcher_icons: ^0.13.1
+  audioplayers: ^6.6.0
+  flutter_unity_widget: ^2022.2.0
 
 
 
@@ -50,10 +52,13 @@ flutter:
     - assets/backgrounds/
     - assets/icons/
     - assets/lottie/
+    - assets/sounds/
 
 
 
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/icons/nebula_app_icon.png"    
+  image_path: "assets/icons/nebula_app_icon.png"  
+  adaptive_icon_foreground: "assets/icons/nebula_app_icon.png"  
+  adaptive_icon_background: "#000000"

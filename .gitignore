@@ -18,6 +18,25 @@ migrate_working_dir/
 *.iws
 .idea/
 
+
+# Flutter
+.dart_tool/
+build/
+.pub/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+
+# Gradle wrapper distributions
+android/gradle/wrapper/dists/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
 # The .vscode folder contains launch configuration and tasks you configure in
 # VS Code which you may wish to be included in version control, so this line
 # is commented out by default.
