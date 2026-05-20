@@ -27,7 +27,7 @@ static Map<String, WidgetBuilder> routes() {
       constellations : (context) => const ConstellationListScreen(),
       news: (context) =>  NewsScreen(),
       // ar: (context) => const ARScreen(),
-      nightSky: (context) => const NightSkyViewScreen(),
+      nightSky: (context) => NightSkyViewScreen(),
       settings: (context) => const SettingScreen(),
 
  

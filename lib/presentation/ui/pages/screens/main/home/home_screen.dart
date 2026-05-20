@@ -44,7 +44,9 @@ class HomeScreen extends StatelessWidget {
                   subtitle: 'Explore stars & constellations',
                   image: 'assets/backgrounds/sky_view.png',
                   onTap: () {
-                    OnTapHelper.onTap(() => {});
+                    OnTapHelper.onTap(() => {
+                          () => Navigator.pushNamed(context, AppRoutes.nightSky),
+                    });
                   },
                 ),
                 const SizedBox(height: 20),
