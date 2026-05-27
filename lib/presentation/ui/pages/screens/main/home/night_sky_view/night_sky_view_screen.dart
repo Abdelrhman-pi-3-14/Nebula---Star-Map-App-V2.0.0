@@ -24,14 +24,15 @@ class _NightSkyViewScreenState extends State<NightSkyViewScreen>
   late final NightSkyCubit _cubit;
   final SensorRepository _repository = SensorRepository();
   StreamSubscription<OrientationData>? _sensorSubscription;
+  
   bool _unityReady = false;
   NightSkySuccess? _cachedState;
+  
   bool _showConstellations = true;
   bool _showLabels = true;
 
-  void _sendToUnity(Map<String, dynamic> data) {
-    sendToUnity('FlutterBridge', 'OnReceiveData', jsonEncode(data));
-  }
+  // Last known orientation to keep messages consistent
+  double _qx = 0.0, _qy = 0.0, _qz = 0.0, _qw = 1.0;
 
   @override
   void initState() {
@@ -43,53 +44,62 @@ class _NightSkyViewScreenState extends State<NightSkyViewScreen>
 
   @override
   void dispose() {
-    _sensorSubscription?.cancel();
+    _stopForwardingSensorData();
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
 
-  // ✅ Initial data: location, time, toggles, neutral gyro
-  void _sendInitialDataToUnity(NightSkySuccess state) {
+
+  void _updateUnity() {
+    if (!_unityReady || _cachedState == null) return;
+
     final data = {
-      'lat': state.latitude,
-      'longitude': state.longitude,
-      'time': DateTime.parse(state.utcTimeIso).millisecondsSinceEpoch,
+      'lat': _cachedState!.latitude,
+      'longitude': _cachedState!.longitude,
+      'time': DateTime.parse(_cachedState!.utcTimeIso).millisecondsSinceEpoch,
       'showLines': _showConstellations,
       'showLabels': _showLabels,
-      'gx': 0.0, 'gy': 0.0, 'gz': 0.0, 'gw': 1.0,
+      'gx': _qx, 
+      'gy': _qy, 
+      'gz': _qz, 
+      'gw': _qw,
     };
-    _sendToUnity(data);
-    debugPrint('✅ Initial data sent to Unity: $data');
+
+    sendToUnity('FlutterBridge', 'OnReceiveData', jsonEncode(data));
   }
 
-  // ✅ Sensor stream – only gyro quaternion
   void _startForwardingSensorData() {
-    _sensorSubscription?.cancel();
+    if (_sensorSubscription != null) return; // Don't restart if already running
+
     _sensorSubscription = _repository.orientationStream.listen((orientationData) {
+      _qx = orientationData.qx;
+      _qy = orientationData.qy;
+      _qz = orientationData.qz;
+      _qw = orientationData.qw;
+      
       if (_unityReady) {
-        final sensorJson = {
-          'gx': orientationData.qx,
-          'gy': orientationData.qy,
-          'gz': orientationData.qz,
-          'gw': orientationData.qw,
-        };
-        _sendToUnity(sensorJson);
+        _updateUnity();
       }
     });
   }
 
+  void _stopForwardingSensorData() {
+    _sensorSubscription?.cancel();
+    _sensorSubscription = null;
+  }
+
   void _toggleConstellations() {
     setState(() => _showConstellations = !_showConstellations);
-    _sendToUnity({'showLines': _showConstellations});
+    _updateUnity();
   }
 
   void _toggleLabels() {
     setState(() => _showLabels = !_showLabels);
-    _sendToUnity({'showLabels': _showLabels});
+    _updateUnity();
   }
 
   Future<void> _exitScene() async {
-    _sensorSubscription?.cancel();
+    _stopForwardingSensorData();
     _unityReady = false;
     pauseUnity();
     if (mounted) Navigator.pop(context);
@@ -99,9 +109,19 @@ class _NightSkyViewScreenState extends State<NightSkyViewScreen>
   void didChangeAppLifecycleState(AppLifecycleState lifecycleState) {
     super.didChangeAppLifecycleState(lifecycleState);
     if (lifecycleState == AppLifecycleState.paused) {
+      _stopForwardingSensorData(); // Stop sensors to save battery and prevent queue clogging
       pauseUnity();
     } else if (lifecycleState == AppLifecycleState.resumed) {
       resumeUnity();
+      if (_cachedState != null) {
+        // Give Unity a moment to wake up before starting sensor stream
+        Timer(const Duration(milliseconds: 500), () {
+          if (mounted) {
+             _startForwardingSensorData();
+             _updateUnity();
+          }
+        });
+      }
     }
   }
 
@@ -115,6 +135,10 @@ class _NightSkyViewScreenState extends State<NightSkyViewScreen>
             ScaffoldMessenger.of(context).showSnackBar(
               SnackBar(content: Text(state.message)),
             );
+          }
+          if (state is NightSkySuccess) {
+            _cachedState = state;
+            _startForwardingSensorData();
           }
         },
         builder: (context, state) {
@@ -134,17 +158,17 @@ class _NightSkyViewScreenState extends State<NightSkyViewScreen>
             );
           }
           if (state is NightSkySuccess) {
-            _cachedState = state;
-            _startForwardingSensorData();
             return Stack(
               children: [
                 Positioned.fill(
                   child: EmbedUnity(
                     onMessageFromUnity: (String message) {
                       debugPrint('📩 From Unity: $message');
-                      if (message == 'UnityReady' && _cachedState != null) {
-                        _unityReady = true;
-                        _sendInitialDataToUnity(_cachedState!);
+                      if (message == 'UnityReady') {
+                        setState(() {
+                          _unityReady = true;
+                        });
+                        _updateUnity();
                       }
                     },
                   ),

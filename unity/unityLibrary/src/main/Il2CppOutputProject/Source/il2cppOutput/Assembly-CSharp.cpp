@@ -347,6 +347,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteralAB212D33D6F8A6C91B8E2377C39CEDF3EC166053
 IL2CPP_EXTERN_C String_t* _stringLiteralAB94F79AF99EB1F84056002952B39BFDEA97D447;
 IL2CPP_EXTERN_C String_t* _stringLiteralABFC9572E7FBE716E78261AC55F3EC92E8D65CC4;
 IL2CPP_EXTERN_C String_t* _stringLiteralACBA6809B63E987548A4137161FEF56B32F8EA59;
+IL2CPP_EXTERN_C String_t* _stringLiteralADBD9D080EFF5ED21AAF28677E9333219DA25079;
 IL2CPP_EXTERN_C String_t* _stringLiteralAF1EB757293BCB5BACD5B263F79B15E7A6745E8B;
 IL2CPP_EXTERN_C String_t* _stringLiteralB0C74D699880D9D5572115322D2654F83AA0195E;
 IL2CPP_EXTERN_C String_t* _stringLiteralB0C8D3CE31BEAEBD3C6894F6A05991B44D2C1FFC;
@@ -399,6 +400,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteralE4959AFD420E006D72782C451DE8685C97B1DB6E
 IL2CPP_EXTERN_C String_t* _stringLiteralE61B489ED2505662D232E8F3793C73FF45180F02;
 IL2CPP_EXTERN_C String_t* _stringLiteralE746F7FF3E3B2EEC8ABC4B2125162B13F5DD1605;
 IL2CPP_EXTERN_C String_t* _stringLiteralE9C626FCCEFBB27D309C2D836714ED94512E896B;
+IL2CPP_EXTERN_C String_t* _stringLiteralE9E6C6DB157A772883F86A02BCF7C2BC281EEC88;
 IL2CPP_EXTERN_C String_t* _stringLiteralEA8E2EA93ED341DAA8DDFD3CA8B39E873DFA8D38;
 IL2CPP_EXTERN_C String_t* _stringLiteralED3551B625E09F5F7F668386E6A3A09C1E7324D4;
 IL2CPP_EXTERN_C String_t* _stringLiteralEDA3F9A04E07DF554F5C7187A1D4592BAEB71850;
@@ -2343,6 +2345,7 @@ inline LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* Component_GetComp
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
 inline TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* Component_GetComponentInChildren_TisTextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_m16085763D8083C7AECF83FF11DD9FF909BE7725D (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, bool ___0_includeInactive, const RuntimeMethod* method)
 {
 	return ((  TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, bool, const RuntimeMethod*))Component_GetComponentInChildren_TisRuntimeObject_m831BC1785A9E9CB99F8D66BDFCF6D606622B5ADB_gshared)(__this, ___0_includeInactive, method);
@@ -2528,7 +2531,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double Math_Clamp_m9B4F48122B570A
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline (float ___0_f, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Repeat_m6F1560A163481BB311D685294E1B463C3E4EB3BA_inline (float ___0_t, float ___1_length, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
 inline SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
 {
 	return ((  SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
@@ -3296,68 +3298,101 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GyroCameraController_ApplyGyroRotation_m
 {
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:100>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:101>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ___0_rawQuat;
-		__this->___rawGyroRotation = L_0;
+		float L_1 = L_0.___w;
+		if ((!(((float)L_1) < ((float)(0.0f)))))
+		{
+			goto IL_0045;
+		}
+	}
+	{
 		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:103>
-		bool L_1 = __this->___hasFirstGyro;
-		if (L_1)
-		{
-			goto IL_0024;
-		}
-	}
-	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2 = ___0_rawQuat;
+		float L_3 = L_2.___x;
+		(&___0_rawQuat)->___x = ((-L_3));
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:104>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = ___0_rawQuat;
+		float L_5 = L_4.___y;
+		(&___0_rawQuat)->___y = ((-L_5));
 		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:105>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2 = __this->___rawGyroRotation;
-		__this->___filteredGyroRotation = L_2;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6 = ___0_rawQuat;
+		float L_7 = L_6.___z;
+		(&___0_rawQuat)->___z = ((-L_7));
 		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:106>
-		__this->___hasFirstGyro = (bool)1;
-		goto IL_0041;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8 = ___0_rawQuat;
+		float L_9 = L_8.___w;
+		(&___0_rawQuat)->___w = ((-L_9));
 	}
 
-IL_0024:
+IL_0045:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:111>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_3 = __this->___rawGyroRotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = __this->___filteredGyroRotation;
-		float L_5 = __this->___quaternionFilterFactor;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6;
-		L_6 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline(L_3, L_4, L_5, NULL);
-		__this->___filteredGyroRotation = L_6;
-	}
-
-IL_0041:
-	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:115>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7 = __this->___baseRotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8 = __this->___filteredGyroRotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_9;
-		L_9 = Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline(L_7, L_8, NULL);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10 = __this->___calibrationOffset;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_11;
-		L_11 = Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline(L_9, L_10, NULL);
-		V_0 = L_11;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:118>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_12 = __this->___targetRotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_13 = V_0;
-		float L_14;
-		L_14 = Quaternion_Angle_mAADDBB3C30736B4C7B75CF3A241C1CF5E0386C26_inline(L_12, L_13, NULL);
-		float L_15 = __this->___deadzoneAngle;
-		if ((!(((float)L_14) > ((float)L_15))))
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:109>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10 = ___0_rawQuat;
+		__this->___rawGyroRotation = L_10;
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:112>
+		bool L_11 = __this->___hasFirstGyro;
+		if (L_11)
 		{
-			goto IL_0079;
+			goto IL_0069;
 		}
 	}
+	{
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:114>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_12 = __this->___rawGyroRotation;
+		__this->___filteredGyroRotation = L_12;
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:115>
+		__this->___hasFirstGyro = (bool)1;
+		goto IL_008e;
+	}
+
+IL_0069:
 	{
 		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:120>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16 = V_0;
-		__this->___targetRotation = L_16;
+		float L_13 = __this->___quaternionFilterFactor;
+		V_1 = ((float)il2cpp_codegen_subtract((1.0f), L_13));
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:121>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14 = __this->___filteredGyroRotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15 = __this->___rawGyroRotation;
+		float L_16 = V_1;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_17;
+		L_17 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline(L_14, L_15, L_16, NULL);
+		__this->___filteredGyroRotation = L_17;
 	}
 
-IL_0079:
+IL_008e:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:122>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:125>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18 = __this->___baseRotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_19 = __this->___filteredGyroRotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_20;
+		L_20 = Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline(L_18, L_19, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_21 = __this->___calibrationOffset;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22;
+		L_22 = Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline(L_20, L_21, NULL);
+		V_0 = L_22;
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:128>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_23 = __this->___targetRotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_24 = V_0;
+		float L_25;
+		L_25 = Quaternion_Angle_mAADDBB3C30736B4C7B75CF3A241C1CF5E0386C26_inline(L_23, L_24, NULL);
+		float L_26 = __this->___deadzoneAngle;
+		if ((!(((float)L_25) > ((float)L_26))))
+		{
+			goto IL_00c6;
+		}
+	}
+	{
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:130>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_27 = V_0;
+		__this->___targetRotation = L_27;
+	}
+
+IL_00c6:
+	{
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:132>
 		return;
 	}
 }
@@ -3377,7 +3412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GyroCameraController_Calibrate_m9AC61857
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 G_B6_0;
 	memset((&G_B6_0), 0, sizeof(G_B6_0));
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:129>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:139>
 		bool L_0 = __this->___isGyroReady;
 		if (L_0)
 		{
@@ -3392,16 +3427,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GyroCameraController_Calibrate_m9AC61857
 		}
 	}
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:131>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:141>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral1DB9E312FF601455452D6C9EA17D98597164652E, NULL);
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:132>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:142>
 		return;
 	}
 
 IL_001b:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:135>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:145>
 		bool L_2 = __this->___useExternalData;
 		if (L_2)
 		{
@@ -3427,7 +3462,7 @@ IL_002f:
 IL_0035:
 	{
 		V_0 = G_B6_0;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:136>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:146>
 		bool L_6 = __this->___useExternalData;
 		if (L_6)
 		{
@@ -3435,7 +3470,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:138>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:148>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7 = V_0;
 		float L_8 = L_7.___x;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_9 = V_0;
@@ -3449,15 +3484,15 @@ IL_0035:
 
 IL_005f:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:140>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:150>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15 = V_0;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16;
 		L_16 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_15, NULL);
 		__this->___calibrationOffset = L_16;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:141>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:151>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral8E19A2D38F0579F42B7E0AAC97FF635DF8A081F6, NULL);
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:142>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:152>
 		return;
 	}
 }
@@ -3465,26 +3500,26 @@ IL_005f:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GyroCameraController_ResetFilters_m67A64133D75887C217DBA421184A4E152299EAE6 (GyroCameraController_tED5C1765E0A282CE492677BE0776669EED5B1EF0* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:146>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:156>
 		__this->___hasFirstGyro = (bool)0;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:147>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:157>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
 		L_0 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
 		__this->___calibrationOffset = L_0;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:148>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:158>
 		__this->___useExternalData = (bool)0;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:149>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:159>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
 		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_1);
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2;
 		L_2 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_1, NULL);
 		__this->___targetRotation = L_2;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:150>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:160>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_3;
 		L_3 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
 		__this->___filteredGyroRotation = L_3;
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:152>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:162>
 		bool L_4 = __this->___isGyroReady;
 		if (L_4)
 		{
@@ -3492,7 +3527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GyroCameraController_ResetFilters_m67A64
 		}
 	}
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:153>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:163>
 		RuntimeObject* L_5;
 		L_5 = GyroCameraController_InitializeGyro_m776B8CAFA231C67B8F10FBE1C71AED1CB7F03C8C(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_6;
@@ -3501,7 +3536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GyroCameraController_ResetFilters_m67A64
 
 IL_004a:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:154>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Resources/GyroCameraController.cs:164>
 		return;
 	}
 }
@@ -5562,47 +5597,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstellationRenderer_ToggleLines_mD6C1E
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisLineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D_m4F17B3CA1E7FFB03C7682312A59B9185E0F67C49_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE9E6C6DB157A772883F86A02BCF7C2BC281EEC88);
 		s_Il2CppMethodInitialized = true;
 	}
-	RuntimeObject* V_0 = NULL;
+	int32_t V_0 = 0;
 	RuntimeObject* V_1 = NULL;
-	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_2 = NULL;
-	RuntimeObject* V_3 = NULL;
+	RuntimeObject* V_2 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_3 = NULL;
+	RuntimeObject* V_4 = NULL;
 	{
 		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:113>
+		V_0 = 0;
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:114>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = Transform_GetEnumerator_mA7E1C882ACA0C33E284711CD09971DEA3FFEF404(L_0, NULL);
-		V_0 = L_1;
+		V_1 = L_1;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_006b:
+FINALLY_0074:
 			{
 				{
-					RuntimeObject* L_2 = V_0;
-					V_3 = ((RuntimeObject*)IsInst((RuntimeObject*)L_2, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
-					RuntimeObject* L_3 = V_3;
+					RuntimeObject* L_2 = V_1;
+					V_4 = ((RuntimeObject*)IsInst((RuntimeObject*)L_2, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+					RuntimeObject* L_3 = V_4;
 					if (!L_3)
 					{
-						goto IL_007b;
+						goto IL_0087;
 					}
 				}
 				{
-					RuntimeObject* L_4 = V_3;
+					RuntimeObject* L_4 = V_4;
 					NullCheck(L_4);
 					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_4);
 				}
 
-IL_007b:
+IL_0087:
 				{
 					return;
 				}
@@ -5611,44 +5651,44 @@ IL_007b:
 		try
 		{
 			{
-				goto IL_0061_1;
+				goto IL_006a_1;
 			}
 
-IL_000e_1:
+IL_0010_1:
 			{
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:113>
-				RuntimeObject* L_5 = V_0;
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:114>
+				RuntimeObject* L_5 = V_1;
 				NullCheck(L_5);
 				RuntimeObject* L_6;
 				L_6 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_5);
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:114>
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:115>
 				NullCheck(((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)CastclassClass((RuntimeObject*)L_6, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var)));
 				RuntimeObject* L_7;
 				L_7 = Transform_GetEnumerator_mA7E1C882ACA0C33E284711CD09971DEA3FFEF404(((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)CastclassClass((RuntimeObject*)L_6, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var)), NULL);
-				V_1 = L_7;
+				V_2 = L_7;
 			}
 			{
 				auto __finallyBlock = il2cpp::utils::Finally([&]
 				{
 
-FINALLY_0050_1:
+FINALLY_0056_1:
 					{
 						{
-							RuntimeObject* L_8 = V_1;
-							V_3 = ((RuntimeObject*)IsInst((RuntimeObject*)L_8, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
-							RuntimeObject* L_9 = V_3;
+							RuntimeObject* L_8 = V_2;
+							V_4 = ((RuntimeObject*)IsInst((RuntimeObject*)L_8, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+							RuntimeObject* L_9 = V_4;
 							if (!L_9)
 							{
-								goto IL_0060_1;
+								goto IL_0069_1;
 							}
 						}
 						{
-							RuntimeObject* L_10 = V_3;
+							RuntimeObject* L_10 = V_4;
 							NullCheck(L_10);
 							InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_10);
 						}
 
-IL_0060_1:
+IL_0069_1:
 						{
 							return;
 						}
@@ -5657,19 +5697,19 @@ IL_0060_1:
 				try
 				{
 					{
-						goto IL_0046_2;
+						goto IL_004c_2;
 					}
 
-IL_0021_2:
+IL_0023_2:
 					{
-						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:114>
-						RuntimeObject* L_11 = V_1;
+						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:115>
+						RuntimeObject* L_11 = V_2;
 						NullCheck(L_11);
 						RuntimeObject* L_12;
 						L_12 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
-						V_2 = ((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)CastclassClass((RuntimeObject*)L_12, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var));
-						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:115>
-						Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = V_2;
+						V_3 = ((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)CastclassClass((RuntimeObject*)L_12, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var));
+						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:116>
+						Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = V_3;
 						NullCheck(L_13);
 						LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_14;
 						L_14 = Component_GetComponent_TisLineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D_m4F17B3CA1E7FFB03C7682312A59B9185E0F67C49(L_13, Component_GetComponent_TisLineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D_m4F17B3CA1E7FFB03C7682312A59B9185E0F67C49_RuntimeMethod_var);
@@ -5678,34 +5718,37 @@ IL_0021_2:
 						L_15 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_14, NULL);
 						if (!L_15)
 						{
-							goto IL_0046_2;
+							goto IL_004c_2;
 						}
 					}
 					{
-						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:116>
-						Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = V_2;
+						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:118>
+						Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = V_3;
 						NullCheck(L_16);
 						GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17;
 						L_17 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_16, NULL);
 						bool L_18 = ___0_visible;
 						NullCheck(L_17);
 						GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_17, L_18, NULL);
+						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:119>
+						int32_t L_19 = V_0;
+						V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 					}
 
-IL_0046_2:
+IL_004c_2:
 					{
-						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:114>
-						RuntimeObject* L_19 = V_1;
-						NullCheck(L_19);
-						bool L_20;
-						L_20 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_19);
-						if (L_20)
+						//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:115>
+						RuntimeObject* L_20 = V_2;
+						NullCheck(L_20);
+						bool L_21;
+						L_21 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_20);
+						if (L_21)
 						{
-							goto IL_0021_2;
+							goto IL_0023_2;
 						}
 					}
 					{
-						goto IL_0061_1;
+						goto IL_006a_1;
 					}
 				}
 				catch(Il2CppExceptionWrapper& e)
@@ -5714,20 +5757,20 @@ IL_0046_2:
 				}
 			}
 
-IL_0061_1:
+IL_006a_1:
 			{
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:113>
-				RuntimeObject* L_21 = V_0;
-				NullCheck(L_21);
-				bool L_22;
-				L_22 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_21);
-				if (L_22)
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:114>
+				RuntimeObject* L_22 = V_1;
+				NullCheck(L_22);
+				bool L_23;
+				L_23 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_22);
+				if (L_23)
 				{
-					goto IL_000e_1;
+					goto IL_0010_1;
 				}
 			}
 			{
-				goto IL_007c;
+				goto IL_0088;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5736,9 +5779,20 @@ IL_0061_1:
 		}
 	}
 
-IL_007c:
+IL_0088:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:117>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:121>
+		bool L_24 = ___0_visible;
+		bool L_25 = L_24;
+		RuntimeObject* L_26 = Box(il2cpp_defaults.boolean_class, &L_25);
+		int32_t L_27 = V_0;
+		int32_t L_28 = L_27;
+		RuntimeObject* L_29 = Box(il2cpp_defaults.int32_class, &L_28);
+		String_t* L_30;
+		L_30 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralE9E6C6DB157A772883F86A02BCF7C2BC281EEC88, L_26, L_29, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_30, NULL);
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:122>
 		return;
 	}
 }
@@ -5749,46 +5803,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstellationRenderer_ToggleLabels_m0470
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInChildren_TisTextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_m16085763D8083C7AECF83FF11DD9FF909BE7725D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralADBD9D080EFF5ED21AAF28677E9333219DA25079);
 		s_Il2CppMethodInitialized = true;
 	}
-	RuntimeObject* V_0 = NULL;
-	TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* V_1 = NULL;
-	RuntimeObject* V_2 = NULL;
+	int32_t V_0 = 0;
+	RuntimeObject* V_1 = NULL;
+	TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* V_2 = NULL;
+	RuntimeObject* V_3 = NULL;
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:121>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:126>
+		V_0 = 0;
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:127>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = Transform_GetEnumerator_mA7E1C882ACA0C33E284711CD09971DEA3FFEF404(L_0, NULL);
-		V_0 = L_1;
+		V_1 = L_1;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_003f:
+FINALLY_0045:
 			{
 				{
-					RuntimeObject* L_2 = V_0;
-					V_2 = ((RuntimeObject*)IsInst((RuntimeObject*)L_2, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
-					RuntimeObject* L_3 = V_2;
+					RuntimeObject* L_2 = V_1;
+					V_3 = ((RuntimeObject*)IsInst((RuntimeObject*)L_2, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+					RuntimeObject* L_3 = V_3;
 					if (!L_3)
 					{
-						goto IL_004f;
+						goto IL_0055;
 					}
 				}
 				{
-					RuntimeObject* L_4 = V_2;
+					RuntimeObject* L_4 = V_3;
 					NullCheck(L_4);
 					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_4);
 				}
 
-IL_004f:
+IL_0055:
 				{
 					return;
 				}
@@ -5797,56 +5856,59 @@ IL_004f:
 		try
 		{
 			{
-				goto IL_0035_1;
+				goto IL_003b_1;
 			}
 
-IL_000e_1:
+IL_0010_1:
 			{
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:121>
-				RuntimeObject* L_5 = V_0;
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:127>
+				RuntimeObject* L_5 = V_1;
 				NullCheck(L_5);
 				RuntimeObject* L_6;
 				L_6 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_5);
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:123>
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:129>
 				NullCheck(((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)CastclassClass((RuntimeObject*)L_6, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var)));
 				TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_7;
 				L_7 = Component_GetComponentInChildren_TisTextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_m16085763D8083C7AECF83FF11DD9FF909BE7725D(((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)CastclassClass((RuntimeObject*)L_6, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_il2cpp_TypeInfo_var)), (bool)1, Component_GetComponentInChildren_TisTextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_m16085763D8083C7AECF83FF11DD9FF909BE7725D_RuntimeMethod_var);
-				V_1 = L_7;
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:124>
-				TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_8 = V_1;
+				V_2 = L_7;
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:130>
+				TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_8 = V_2;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_9;
 				L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 				if (!L_9)
 				{
-					goto IL_0035_1;
+					goto IL_003b_1;
 				}
 			}
 			{
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:124>
-				TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_10 = V_1;
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:132>
+				TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_10 = V_2;
 				NullCheck(L_10);
 				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
 				L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_10, NULL);
 				bool L_12 = ___0_visible;
 				NullCheck(L_11);
 				GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, L_12, NULL);
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:133>
+				int32_t L_13 = V_0;
+				V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 			}
 
-IL_0035_1:
+IL_003b_1:
 			{
-				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:121>
-				RuntimeObject* L_13 = V_0;
-				NullCheck(L_13);
-				bool L_14;
-				L_14 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_13);
-				if (L_14)
+				//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:127>
+				RuntimeObject* L_14 = V_1;
+				NullCheck(L_14);
+				bool L_15;
+				L_15 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_14);
+				if (L_15)
 				{
-					goto IL_000e_1;
+					goto IL_0010_1;
 				}
 			}
 			{
-				goto IL_0050;
+				goto IL_0056;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5855,9 +5917,20 @@ IL_0035_1:
 		}
 	}
 
-IL_0050:
+IL_0056:
 	{
-		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:126>
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:136>
+		bool L_16 = ___0_visible;
+		bool L_17 = L_16;
+		RuntimeObject* L_18 = Box(il2cpp_defaults.boolean_class, &L_17);
+		int32_t L_19 = V_0;
+		int32_t L_20 = L_19;
+		RuntimeObject* L_21 = Box(il2cpp_defaults.int32_class, &L_20);
+		String_t* L_22;
+		L_22 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralADBD9D080EFF5ED21AAF28677E9333219DA25079, L_18, L_21, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_22, NULL);
+		//<source_info:D:/kotlin projects/portofolio/nebula_beta/nebula_beta/Assets/Scripts/constllation/ConstellationRenderer.cs:137>
 		return;
 	}
 }

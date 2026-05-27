@@ -1,6 +1,8 @@
 // presentation/ui/pages/screens/setting_screen.dart
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:nebula/business_logic/cubit/settings_cubit/settings_cubit.dart';
 import 'package:nebula/data/local/shared_prefrences/shared_prefrences.dart';
 import 'package:nebula/helpers/on_tap_helper.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -191,7 +193,7 @@ class _SettingScreenState extends State<SettingScreen> {
               final newName = _usernameController.text.trim();
               if (newName.isNotEmpty) {
                 setState(() => _username = newName);
-                await _saveUsername(newName);
+                context.read<SettingsCubit>().updateName(newName);
               }
               Navigator.pop(ctx);
             },
@@ -250,7 +252,8 @@ class _SettingScreenState extends State<SettingScreen> {
                         value: _soundEnabled,
                         onChanged: (value) async {
                           setState(() => _soundEnabled = value);
-                          await _saveSoundEnabled(value);
+                          context.read<SettingsCubit>().updateHasSound(value);
+                          SoundManager.isSoundEnabled = value;
                         },
                         activeColor: Colors.blue,
                       ),

@@ -1,13 +1,18 @@
 // presentation/ui/pages/screens/main/home/home_screen.dart
 import 'package:flutter/material.dart';
-import 'package:nebula/data/local/shared_prefrences/shared_prefrences.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:nebula/business_logic/cubit/settings_cubit/settings_cubit.dart';
 import 'package:nebula/helpers/on_tap_helper.dart';
 import 'package:nebula/presentation/navigation/app_routes.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
 
+class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -17,13 +22,17 @@ class HomeScreen extends StatelessWidget {
           const SizedBox(height: 32),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Text(
-              'Hi, ${UserSharedPrefs.userName}',
-              style: const TextStyle(
-                color: Colors.white,
-                fontSize: 32,
-                fontWeight: FontWeight.bold,
-              ),
+            child: BlocBuilder<SettingsCubit, SettingsState>(
+              builder: (context, state) {
+                return Text(
+                  'Hi, ${state.username}',
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 32,
+                    fontWeight: FontWeight.bold,
+                  ),
+                );
+              },
             ),
           ),
           const SizedBox(height: 16),
@@ -43,11 +52,11 @@ class HomeScreen extends StatelessWidget {
                   title: 'Night Sky View',
                   subtitle: 'Explore stars & constellations',
                   image: 'assets/backgrounds/sky_view.png',
-                onTap: () {
-  OnTapHelper.onTap(() {
-    Navigator.pushNamed(context, AppRoutes.nightSky);
-  });
-},
+                  onTap: () {
+                    OnTapHelper.onTap(() {
+                      Navigator.pushNamed(context, AppRoutes.nightSky);
+                    });
+                  },
                 ),
                 const SizedBox(height: 20),
                 NebulaCard(

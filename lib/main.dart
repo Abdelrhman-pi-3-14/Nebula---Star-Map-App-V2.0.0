@@ -6,6 +6,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'package:nebula/business_logic/cubit/hubble_cubit/hubble_cubit.dart';
 import 'package:nebula/business_logic/cubit/nasa_cubit/nasa_cubit.dart';
 import 'package:nebula/business_logic/cubit/night_sky_cubit/night_sky_cubit.dart';
+import 'package:nebula/business_logic/cubit/settings_cubit/settings_cubit.dart';
 import 'package:nebula/business_logic/cubit/stars_cubit/constilation_bloc_cubit.dart';
 import 'package:nebula/data/local/cache/constellation_cache.dart';
 import 'package:nebula/data/local/cache/hubble_cache.dart';
@@ -93,6 +94,7 @@ class MyApp extends StatelessWidget {
         BlocProvider(create: (_) => HubbleCubit(hubbleRepo)),
         BlocProvider(create: (_) => ConstilationBlocCubit(constellationRepo)),
         BlocProvider(create: (_) => NightSkyCubit(repository: sensorRepo)),
+        BlocProvider(create: (_) => SettingsCubit()),
       ],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
