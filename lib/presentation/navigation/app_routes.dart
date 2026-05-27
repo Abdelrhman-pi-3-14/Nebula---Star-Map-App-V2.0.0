@@ -1,5 +1,6 @@
 // presentation/navigation/app_routes.dart
 import 'package:flutter/material.dart';
+import 'package:nebula/presentation/ui/pages/screens/first_screen/first_screen.dart';
 import 'package:nebula/presentation/ui/pages/screens/main/home/library_screen/hubble/hubble_image_list_screen.dart';
 import 'package:nebula/presentation/ui/pages/screens/main/home/library_screen/library_screen.dart';
 import 'package:nebula/presentation/ui/pages/screens/main/home/library_screen/stars/starts_list.dart';
@@ -17,6 +18,8 @@ class AppRoutes {
   static const String ar = '/ar';
   static const String nightSky = '/night-sky';
   static const String settings = '/settings';
+  static const String firstScreen = '/first-screen';
+
 
 
 static Map<String, WidgetBuilder> routes() {
@@ -29,7 +32,7 @@ static Map<String, WidgetBuilder> routes() {
       // ar: (context) => const ARScreen(),
       nightSky: (context) => NightSkyViewScreen(),
       settings: (context) => const SettingScreen(),
-
+      firstScreen: (context) => const FirstScreen(),
  
     };
   }

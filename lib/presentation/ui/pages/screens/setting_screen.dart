@@ -2,6 +2,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:nebula/data/local/shared_prefrences/shared_prefrences.dart';
+import 'package:nebula/helpers/on_tap_helper.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:nebula/data/services/local/sensors/location_service.dart';
 import 'package:nebula/data/services/local/sensors/oreintation_service.dart';
@@ -209,7 +210,7 @@ class _SettingScreenState extends State<SettingScreen> {
         backgroundColor: Colors.black54,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: Colors.white),
-          onPressed: () => Navigator.pop(context),
+          onPressed: () => OnTapHelper.onTap(() => Navigator.pop(context)),
         ),
         title: const Text('Settings', style: TextStyle(color: Colors.white)),
         centerTitle: true,

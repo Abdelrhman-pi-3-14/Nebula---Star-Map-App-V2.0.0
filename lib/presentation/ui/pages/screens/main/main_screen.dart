@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
 import 'package:nebula/data/services/local/sounds/sound_services.dart';
+import 'package:nebula/helpers/on_tap_helper.dart';
 import 'package:nebula/presentation/navigation/app_routes.dart';
 import 'package:nebula/presentation/ui/pages/screens/main/ship_mode/ship_mood_screen.dart';
 import 'package:nebula/presentation/ui/pages/screens/main/home/home_screen.dart';
@@ -68,71 +69,26 @@ class _MainScreenState extends State<MainScreen> {
         backgroundColor: Colors.black,
         elevation: 0,
         leading: IconButton(
-          icon: const Icon(Icons.menu),
-          onPressed: () => _scaffoldKey.currentState?.openDrawer(),
+          icon: const Icon(Icons.settings, color: Colors.white70),
+          onPressed: () => OnTapHelper.onTap(
+            () => Navigator.pushNamed(context, AppRoutes.settings),
+          ),
         ),
       ),
 
-      /// 🔹 Drawer
-      drawer: Drawer(
-        backgroundColor: Colors.black,
-        child: ListView(
-          padding: EdgeInsets.zero,
-          children: [
-            DrawerHeader(
-              decoration: const BoxDecoration(color: Colors.black),
-              child: Lottie.asset("assets/lottie/stars.json", fit: BoxFit.fill),
-            ),
 
-            ListTile(
-              leading: const Icon(Icons.home, color: Colors.white70),
-              title: const Text(
-                'Home',
-                style: TextStyle(color: Colors.white70),
-              ),
-              onTap: () => {
-                SoundManager.click(),
-                _onTap(0),
-              },
-            ),
-            ListTile(
-              leading: const Icon(Icons.settings, color: Colors.white70),
-              title: const Text(
-                'Settings',
-                style: TextStyle(color: Colors.white70),
-              ),
-              onTap: () => {
-                SoundManager.click(),
-                Navigator.pushNamed(context, AppRoutes.settings),
-              },
-            ),
-            ListTile(
-              leading: const Icon(Icons.info, color: Colors.white70),
-              title: const Text(
-                'About',
-                style: TextStyle(color: Colors.white70),
-              ),
-              onTap: () {
-                SoundManager.click();
-                 _onTap(2); },
-            ),
-          ],
-        ),
-      ),
 
-      /// 🔥 PageView (SWIPE ENABLED)
       body: PageView(
         controller: _controller,
         onPageChanged: (index) => setState(() => _page = index),
         children: [HomeScreen(), ShipModeScreen(), AboutScreen()],
       ),
 
-      /// 🔻 Bottom Navigation
       bottomNavigationBar: BottomNavigationBar(
         items: items,
         backgroundColor: Colors.black,
         currentIndex: _page,
-        onTap: _onTap,
+        onTap: (index) => OnTapHelper.onTap(() => _onTap(index)),
       ),
     );
   }

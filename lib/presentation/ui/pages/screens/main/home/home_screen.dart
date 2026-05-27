@@ -43,11 +43,11 @@ class HomeScreen extends StatelessWidget {
                   title: 'Night Sky View',
                   subtitle: 'Explore stars & constellations',
                   image: 'assets/backgrounds/sky_view.png',
-                  onTap: () {
-                    OnTapHelper.onTap(() => {
-                          () => Navigator.pushNamed(context, AppRoutes.nightSky),
-                    });
-                  },
+                onTap: () {
+  OnTapHelper.onTap(() {
+    Navigator.pushNamed(context, AppRoutes.nightSky);
+  });
+},
                 ),
                 const SizedBox(height: 20),
                 NebulaCard(

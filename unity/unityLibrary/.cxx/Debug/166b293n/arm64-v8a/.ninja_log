@@ -1,10 +1,10 @@
 # ninja log v5
-228	47398	8010092106067688	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3d7099de42615fcb
-0	47541	8010092106092847	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	aac5005e9f879573
-180	47543	8010092104721026	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	8719cede1a2c846b
-174	47545	8010092108699322	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	78c49a80f571d51b
-187	47546	8010092107572079	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c6406e16ca8d399f
-350	47548	8010092106201931	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	94e3df1d3edc852c
-167	47550	8010092106102863	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2060e15ba803c55
-330	47552	8010092104806586	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	ec68104a68074f6e
-47566	50402	8010092139381305	D:/kotlin_projects/portofolio/flutter_projects/nebula/unity/unityLibrary/build/intermediates/cxx/Debug/166b293n/obj/arm64-v8a/libgame.so	5aa5aa45037cac15
+62	11504	8015417076008052	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	8719cede1a2c846b
+111	11636	8015417077358364	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	ec68104a68074f6e
+1	12078	8015417081748285	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	aac5005e9f879573
+18	12085	8015417081834972	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3d7099de42615fcb
+7	12153	8015417082474441	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2060e15ba803c55
+104	12215	8015417083101146	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	94e3df1d3edc852c
+48	12336	8015417084241263	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c6406e16ca8d399f
+12	12339	8015417084300408	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	78c49a80f571d51b
+12340	13834	8015417099236615	D:/kotlin_projects/portofolio/flutter_projects/nebula/unity/unityLibrary/build/intermediates/cxx/Debug/166b293n/obj/arm64-v8a/libgame.so	5aa5aa45037cac15

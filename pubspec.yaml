@@ -34,7 +34,7 @@ dependencies:
   audioplayers: ^6.6.0
   flutter_embed_unity: 2.0.0
   flutter_embed_unity_6000_0_android: 2.0.0
-
+  gif_view: ^1.0.3
 
 dev_dependencies:
   flutter_test:
