@@ -285,32 +285,32 @@ flutter run
 ## 🌌 Application Preview
 
 <p align="center">
-  <img src="assets/scrrenShots/SS1.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS2.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS3.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS1.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS2.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS3.jpeg" width="30%"/>
 </p>
 
 <p align="center">
-  <img src="assets/scrrenShots/SS4.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS5.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS6.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS4.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS5.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS6.jpeg" width="30%"/>
 </p>
 
 <p align="center">
-  <img src="assets/scrrenShots/SS7.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS8.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS9.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS7.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS8.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS9.jpeg" width="30%"/>
 </p>
 
 <p align="center">
-  <img src="assets/scrrenShots/SS10.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS11.jpeg" width="30%"/>
-  <img src="assets/scrrenShots/SS12.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS10.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS11.jpeg" width="30%"/>
+  <img src="assets/screenShots/SS12.jpeg" width="30%"/>
 </p>
 
 <p align="center">
-  <img src="assets/scrrenShots/SS13.jpeg" width="45%"/>
-  <img src="assets/scrrenShots/SS14.jpeg" width="45%"/>
+  <img src="assets/screenShots/SS13.jpeg" width="45%"/>
+  <img src="assets/screenShots/SS14.jpeg" width="45%"/>
 </p>
 
 ---
