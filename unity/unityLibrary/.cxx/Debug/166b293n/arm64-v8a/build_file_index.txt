@@ -1,2 +1,0 @@
-D:\kotlin_projects\portofolio\flutter_projects\nebula\unity\unityLibrary\src\main\cpp\CMakeLists.txt
-D:\kotlin_projects\portofolio\flutter_projects\nebula\unity\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

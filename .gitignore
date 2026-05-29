@@ -1,44 +1,100 @@
+# -------------------------------------------------------------------------
 # Flutter
+# -------------------------------------------------------------------------
+build/
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .packages
-.pub-cache/
 .pub/
-build/
+.metadata
 
+# -------------------------------------------------------------------------
 # Android
-**/android/.gradle
-**/android/app/build/
-**/android/build/
+# -------------------------------------------------------------------------
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+android/*.iml
+android/**/*.iml
+android/*.log
+android/captures/
+.externalNativeBuild/
+.cxx/
 
-# iOS
-**/ios/Pods/
-**/ios/.symlinks/
-**/ios/Flutter/Flutter.framework
-**/ios/Flutter/Flutter.podspec
+# -------------------------------------------------------------------------
+# iOS / macOS
+# -------------------------------------------------------------------------
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/.symlinks/
+ios/Runner/GeneratedPluginRegistrant.*
+.DS_Store
 
-# VS Code
-.vscode/
-
-# IntelliJ / Android Studio
-.idea/
-*.iml
-
-# Logs
-*.log
-
-# APKs
-*.apk
-*.aab
-
-# Unity
+# -------------------------------------------------------------------------
+# Unity (Source and Exports)
+# -------------------------------------------------------------------------
+# Unity project folders
 unity/Library/
 unity/Temp/
 unity/Obj/
 unity/Build/
+unity/Builds/
 unity/Logs/
 unity/UserSettings/
+unity/MemoryCaptures/
+unity/Backups/
 
-# Unity exported libs
+# Android Unity Export specific
 unity/unityLibrary/symbols/
+unity/local.properties
+unity/.gradle/
+unity/build/
+unity/Nebula_BurstDebugInformation_DoNotShip/
+
+# -------------------------------------------------------------------------
+# IDEs
+# -------------------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.run/
+
+# -------------------------------------------------------------------------
+# Environment & Secrets
+# -------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------------------------------------------------------
+# Web
+# -------------------------------------------------------------------------
+.last_build_id
+
+
+
+# -------------------------------------------------------------------------
+# Flutter Generated
+# -------------------------------------------------------------------------
+GeneratedPluginRegistrant.*
+generated_plugin_registrant.*
+generated_plugins.cmake
+
+# Flutter build outputs
+*.apk
+*.aab
+
+# -------------------------------------------------------------------------
+# Unity Generated Export Artifacts
+# -------------------------------------------------------------------------
+unity/unityLibrary/src/main/jniLibs/
+unity/unityLibrary/build/
+unity/unityLibrary/.cxx/
